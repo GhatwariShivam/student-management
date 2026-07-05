@@ -2,6 +2,8 @@
 # It prints the menu and takes user input.
 # Then it calls the appropriate function based on the input.
 
+import database
+
 def menu():
     """It contains the menu and prints when called."""
     print("\n===== Student Management System =====")
@@ -13,7 +15,9 @@ def menu():
     print("6. Exit\n")
     
 def main():
-    """It contains the program loop and it starts the application."""
+    """It contains the program loop and it starts the application and also creates the database and table."""
+    database.create_database()
+    
     while True:
         menu()
         
