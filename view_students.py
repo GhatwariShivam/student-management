@@ -32,6 +32,8 @@ def view_students():
     
     print_the_student_table(student_table)
     
+    input("\nPress <enter> for main menu...")
+    
 if __name__ == "__main__":
     view_students()
     

@@ -3,6 +3,8 @@
 # Then it calls the appropriate function based on the input.
 
 import database
+from add_student import add_student
+from view_students import view_students
 
 def menu():
     """It contains the menu and prints when called."""
@@ -24,9 +26,9 @@ def main():
         user_choice = input("Enter your choice: ")
         
         if user_choice == "1":
-            print("\nadd_student function is called...")
+            add_student()
         elif user_choice == "2":
-            print("\nview_students function is called...")
+            view_students()
         elif user_choice == "3":
             print("\nsearch_student function is called...")
         elif user_choice == "4":
