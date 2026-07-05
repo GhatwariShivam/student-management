@@ -6,6 +6,7 @@ import database
 from add_student import add_student
 from view_students import view_students
 from search_student import search_student
+from update_student import update_student
 
 def menu():
     """It contains the menu and prints when called."""
@@ -33,7 +34,7 @@ def main():
         elif user_choice == "3":
             search_student()
         elif user_choice == "4":
-            print("\nupdate_student function is called...")
+            update_student()
         elif user_choice == "5":
             print("\ndelete_student function is called...")
         elif user_choice == "6":
