@@ -1,0 +1,39 @@
+# It contains the menu.
+# It prints the menu and takes user input.
+# Then it calls the appropriate function based on the input.
+
+def menu():
+    """It contains the menu and prints when called."""
+    print("\n===== Student Management System =====")
+    print("1. Add Student")
+    print("2. View Students")
+    print("3. Search Student")
+    print("4. Update Student")
+    print("5. Delete Student")
+    print("6. Exit\n")
+    
+def main():
+    """It contains the program loop and it starts the application."""
+    while True:
+        menu()
+        
+        user_choice = input("Enter your choice: ")
+        
+        if user_choice == "1":
+            print("\nadd_student function is called...")
+        elif user_choice == "2":
+            print("\nview_students function is called...")
+        elif user_choice == "3":
+            print("\nsearch_student function is called...")
+        elif user_choice == "4":
+            print("\nupdate_student function is called...")
+        elif user_choice == "5":
+            print("\ndelete_student function is called...")
+        elif user_choice == "6":
+            break
+        else: 
+            print("\nInvalid input")
+
+if __name__ == "__main__":
+    main()
+            
